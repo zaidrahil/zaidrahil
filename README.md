@@ -41,6 +41,9 @@ An intelligent application designed to scrape, analyze, and condense lengthy new
 ### [wedding-invitation](https://github.com/zaidrahil/wedding-invitation)
 A fun, interactive web project blending celebration with code—turning a traditional event into a modern digital experience!
 
+### sahayog
+
+https://github.com/zaidrahil/sahayog-python
 ---
 
 ## Let's Connect!
