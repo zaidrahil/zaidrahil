@@ -27,6 +27,15 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 
 ---
 
+## Learning repositories
+
+- [Python fundamentals](https://github.com/zaidrahil/learnpython) — variables, control flow, collections, functions, files, and projects.
+- [MATLAB basics](https://github.com/zaidrahil/matlabbasics) — arrays, indexing, matrix operations, plotting, and functions.
+- [NumPy learning path](https://github.com/zaidrahil/learningnumpy) — arrays, broadcasting, indexing, and random sampling.
+- [Pandas course](https://github.com/zaidrahil/zaidrahil/tree/main/pandas-learning) — Series, DataFrames, filtering, cleaning, and analysis.
+
+---
+
 ## Projects
 
 ### [ai-study-assisant](https://github.com/zaidrahil/ai-study-assisant)
