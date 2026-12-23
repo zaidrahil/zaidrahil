@@ -34,7 +34,7 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 - [Python fundamentals](https://github.com/zaidrahil/learnpython) — variables, control flow, collections, functions, files, and projects.
 - [MATLAB basics](https://github.com/zaidrahil/matlabbasics) — arrays, indexing, matrix operations, plotting, and functions.
 - [NumPy learning path](https://github.com/zaidrahil/learningnumpy) — arrays, broadcasting, indexing, and random sampling.
-- [Pandas course](https://github.com/zaidrahil/zaidrahil/tree/main/pandas-learning) — Series, DataFrames, filtering, cleaning, and analysis.
+- [Pandas course](https://github.com/zaidrahil/pandas-learning) — Series, DataFrames, filtering, cleaning, and analysis.
 - [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.
 
 ---
@@ -64,3 +64,4 @@ https://github.com/zaidrahil/sahayog-python
 
 ---
 *“Stay curious, stay positive, and keep building!”*
+

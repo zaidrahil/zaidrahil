@@ -1,4 +1,0 @@
-# Large or downloaded datasets are not stored in Git.
-data/*.csv
-data/*.zip
-
