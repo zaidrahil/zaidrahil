@@ -5,6 +5,8 @@ Bridging artificial intelligence and cognitive potential. Dedicated to redesigni
 *An introverted builder passionate about AI and crafting smart tools.*  
 Positive thinker, open-minded, hard-working, and continuous learner.
 
+🌐 **Portfolio:** [View my work and learning progress](https://zaidrahil.github.io/portfolio/)
+
 ---
 
 ### Languages & Frameworks
