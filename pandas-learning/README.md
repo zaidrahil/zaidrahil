@@ -1,6 +1,6 @@
 # Pandas Learning Path
 
-A beginner-friendly course in pandas built from the original notebooks in `E:\pack2`. It introduces labeled tabular data, teaches each operation in context, and finishes with cleaning and analysis.
+A beginner-friendly pandas course with five ordered notebooks. Each lesson explains the theory and purpose of the pandas methods before showing corrected, self-contained examples. The original raw notebooks are preserved in [archive/original-notebooks](archive/original-notebooks/).
 
 ## Lessons
 
