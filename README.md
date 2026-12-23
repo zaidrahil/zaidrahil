@@ -35,6 +35,7 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 - [MATLAB basics](https://github.com/zaidrahil/matlabbasics) — arrays, indexing, matrix operations, plotting, and functions.
 - [NumPy learning path](https://github.com/zaidrahil/learningnumpy) — arrays, broadcasting, indexing, and random sampling.
 - [Pandas course](https://github.com/zaidrahil/zaidrahil/tree/main/pandas-learning) — Series, DataFrames, filtering, cleaning, and analysis.
+- [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.
 
 ---
 
