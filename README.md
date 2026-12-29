@@ -29,7 +29,11 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 
 ---
 
-## Learning repository- [Learning Hub](https://github.com/zaidrahil/learning-hub) — organized Python, NumPy, pandas, and MATLAB lessons with explanations and notebooks. [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.---
+## What I've been working on
+
+- I put my Python, NumPy, pandas, and MATLAB lessons in one [Learning Hub](https://github.com/zaidrahil/learning-hub). The [Python lessons](https://github.com/zaidrahil/learning-hub/tree/main/python/lessons) start with variables and end with a small guessing game.
+- My [Matplotlib notebooks](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) show how to choose a chart and label it, using small datasets.
+- In NumPy Tutorials, I opened [PR #327](https://github.com/numpy/numpy-tutorials/pull/327) to make CSV previews work on Windows without the Unix `head` command.
 
 ## Projects
 
