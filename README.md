@@ -29,23 +29,12 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 
 ---
 
-## Learning repositories
-
-- [Python fundamentals](https://github.com/zaidrahil/learnpython) — variables, control flow, collections, functions, files, and projects.
-- [MATLAB basics](https://github.com/zaidrahil/matlabbasics) — arrays, indexing, matrix operations, plotting, and functions.
-- [NumPy learning path](https://github.com/zaidrahil/learningnumpy) — arrays, broadcasting, indexing, and random sampling.
-- [Pandas course](https://github.com/zaidrahil/pandas-learning) — Series, DataFrames, filtering, cleaning, and analysis.
-- [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.
-
----
+## Learning repository\n\n- [Learning Hub](https://github.com/zaidrahil/learning-hub) — organized Python, NumPy, pandas, and MATLAB lessons with explanations and notebooks.\n- [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.\n\n---
 
 ## Projects
 
 ### [ai-study-assisant](https://github.com/zaidrahil/ai-study-assisant)
 An interactive learning tool designed to support cognitive growth and natural exploration by tailoring explanations, summarizing concepts, and guiding students through complex subjects.
-
-### [aliengame](https://github.com/zaidrahil/aliengame)
-An interactive Python-based arcade game featuring engaging mechanics and custom logic.
 
 ### [ainews](https://github.com/zaidrahil/ainews)
 An intelligent application designed to scrape, analyze, and condense lengthy news articles into concise summaries using natural language processing.
@@ -64,4 +53,5 @@ https://github.com/zaidrahil/sahayog-python
 
 ---
 *“Stay curious, stay positive, and keep building!”*
+
 
