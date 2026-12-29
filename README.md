@@ -29,7 +29,7 @@ Positive thinker, open-minded, hard-working, and continuous learner.
 
 ---
 
-## Learning repository\n\n- [Learning Hub](https://github.com/zaidrahil/learning-hub) — organized Python, NumPy, pandas, and MATLAB lessons with explanations and notebooks.\n- [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.\n\n---
+## Learning repository- [Learning Hub](https://github.com/zaidrahil/learning-hub) — organized Python, NumPy, pandas, and MATLAB lessons with explanations and notebooks. [Matplotlib course](https://github.com/zaidrahil/zaidrahil/tree/main/matplotlib-learning) — line customization, chart types, subplots, and readable visualizations.---
 
 ## Projects
 
